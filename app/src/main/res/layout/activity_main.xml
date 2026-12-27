@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#070A10"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_pill_gold"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="5dp"
+            android:text="原相机无障碍伴拍插件 · v0.1"
+            android:textColor="#F2CF8C"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="取景教练"
+            android:textColor="#F5F7FB"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:lineSpacingExtra="4dp"
+            android:text="不抢系统原相机镜头、保留 100% 满血 HDR 画质！开启悬浮窗与画面识别后，照常用原相机拍照，浮层实时给出人像骨架与摆姿话术。"
+            android:textColor="#A8B3C5"
+            android:textSize="14sp" />
+
+        <!-- Status Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_glass_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="权限与开关状态"
+                android:textColor="#F2CF8C"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvOverlayStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="悬浮窗权限：检测中…"
+                android:textColor="#EBF0F8"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvA11yStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="无障碍自动感应（可选）：检测中…"
+                android:textColor="#EBF0F8"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvServiceStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="悬浮教练服务：未开启"
+                android:textColor="#96C8F8"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Primary Action Buttons -->
+        <Button
+            android:id="@+id/btnToggleCoach"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#F2CF8C"
+            android:text="一键开启取景教练（含识别）"
+            android:textAllCaps="false"
+            android:textColor="#171208"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnOpenCamera"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:text="打开系统原相机开拍"
+            android:textAllCaps="false"
+            android:textColor="#F5F7FB" />
+
+        <Button
+            android:id="@+id/btnOverlayPerm"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="8dp"
+            android:text="1. 去开启「悬浮窗显示在其他应用上层」"
+            android:textAllCaps="false"
+            android:textColor="#F2CF8C" />
+
+        <Button
+            android:id="@+id/btnA11yPerm"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:text="2. 去开启「无障碍自动感应」（打开原相机自动弹出）"
+            android:textAllCaps="false"
+            android:textColor="#96C8F8" />
+
+        <!-- Guide Note -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_glass_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="快捷用法"
+                android:textColor="#F2CF8C"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:lineSpacingExtra="4dp"
+                android:text="• 下拉手机通知栏控制中心，编辑添加「取景教练」磁贴，以后随时一键开关。\n• 悬浮卡片可自由拖动位置；骨骼线条完全穿透点击，不会挡住你按原相机快门。\n• 全程在手机本地离线运算，不上传任何画面。"
+                android:textColor="#A8B3C5"
+                android:textSize="12.5sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
