@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">取景教练</string>
+    <string name="tile_label">取景教练</string>
+    <string name="accessibility_label">取景教练 · 原相机自动感应</string>
+    <string name="accessibility_description">仅用于检测是否打开了系统原相机 App，打开时自动显示人像摆姿悬浮提示，切出后自动隐藏；不会读取屏幕文字或收集任何隐私数据。</string>
+</resources>
