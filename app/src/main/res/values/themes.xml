@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PoseCoach" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#F2CF8C</item>
+        <item name="colorPrimaryVariant">#DDA855</item>
+        <item name="colorOnPrimary">#171208</item>
+        <item name="android:statusBarColor">#070A10</item>
+        <item name="android:navigationBarColor">#070A10</item>
+        <item name="android:windowBackground">#070A10</item>
+    </style>
+</resources>
